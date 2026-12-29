@@ -23,7 +23,6 @@ I'm currently developing my networking knowledge through Cisco Networking Academ
 ### 📚 Certifications & Learning
 - Cisco Networking Basics
 - Getting Started with Cisco Packet Tracer
-- AWS Cloud Practitioner Essentials
 
 ### 🚀 Current Learning
 - Cisco Network Devices and Initial Configuration
