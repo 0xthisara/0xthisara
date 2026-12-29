@@ -32,4 +32,4 @@ I'm currently developing my networking knowledge through Cisco Networking Academ
 
 ### 🔗 Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/thisara-abesekara)
-- [GitHub](https://github.com/0xthisara)
+
